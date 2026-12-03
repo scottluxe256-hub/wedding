@@ -1,0 +1,106 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Poppins', sans-serif; 
+}
+
+body { 
+    /* PERBAIKAN SAKTI: Ditambahkan ../ agar keluar dari folder css dan masuk ke assets */
+    background: url('../assets/b52e245e77ced895b50b167fe6e8e733.jpg') no-repeat center center fixed; 
+    background-size: cover; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
+}
+
+.card.login { 
+    width: 400px; 
+    background: rgba(0, 0, 0, 0.8); 
+    backdrop-filter: blur(15px); 
+    padding: 40px 30px; 
+    border-radius: 20px; 
+    border: 1.5px solid #c9a650; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5), 0 0 20px rgba(201,166,80,0.3); 
+    color: #c9a650; 
+}
+
+.card.login h1 { 
+    font-family: 'island moment', cursive; 
+    font-size: 55px; 
+    margin-bottom: 20px; 
+    text-align: center; 
+    text-shadow: 2px 2px 5px rgba(255,255,255,0.3); 
+    font-weight: normal; 
+}
+
+.card.login label { 
+    display: block; 
+    margin-top: 15px; 
+    margin-bottom: 5px; 
+    font-size: 14px; 
+    letter-spacing: 1px; 
+    color: #efcf83; 
+}
+
+.card.login input { 
+    width: 100%; 
+    padding: 12px 15px; 
+    border-radius: 25px; 
+    border: 1px solid #c9a650; 
+    background: rgba(255,255,255,0.1); 
+    color: #fff; 
+    outline: none; 
+    transition: 0.3s; 
+}
+
+.card.login input:focus { 
+    background: rgba(255,255,255,0.2); 
+    box-shadow: 0 0 10px rgba(201,166,80,0.5); 
+}
+
+.btn-green { 
+    background: #c9a650; 
+    border: none; 
+    padding: 12px; 
+    border-radius: 25px; 
+    margin-top: 25px; 
+    cursor: pointer; 
+    color: #1a1a1a; 
+    font-weight: bold; 
+    width: 100%; 
+    transition: 0.3s; 
+    font-size: 16px; 
+}
+
+.btn-green:hover { 
+    background: #efcf83; 
+    box-shadow: 0 5px 15px rgba(201,166,80,0.5); 
+    transform: translateY(-2px); 
+}
+
+.btn-red { 
+    background: transparent; 
+    border: 1px solid #ff4d4d; 
+    padding: 12px; 
+    border-radius: 25px; 
+    margin-top: 15px; 
+    cursor: pointer; 
+    color: #ff4d4d; 
+    font-weight: bold; 
+    width: 100%; 
+    transition: 0.3s; 
+}
+
+.btn-red:hover { 
+    background: #ff4d4d; 
+    color: #fff; 
+    transform: translateY(-2px); 
+}
+
+@media (max-width: 768px) { 
+    .card.login { 
+        width: 90%; 
+    } 
+}
